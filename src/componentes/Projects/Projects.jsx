@@ -23,10 +23,10 @@ const projects = [
     link: 'https://rick-morty-api-alpha.vercel.app/',
   },
   {
-    img: '/buscar.png',
-    title: 'Proyecto en desarrollo',
-    description: 'Próximamente se añadirá una descripción detallada de este proyecto.',
-    link: 'https://react.dev',
+    img: '/sistema_academico.png',
+    title: 'Sistema Academico y Administrativo',
+    description: 'Sistema web de gestión académica y administrativa desarrollado para el Centro Comunitario El Café. Permite administrar estudiantes, profesores, niveles académicos, calificaciones y pagos desde una plataforma centralizada, facilitando el control de la información y optimizando los procesos administrativos y educativos.',
+    link: 'https://sistema-academico-elcafe.vercel.app/',
   },
   {
     img: '/buscar.png',
