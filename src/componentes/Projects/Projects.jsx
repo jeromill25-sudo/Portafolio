@@ -32,7 +32,7 @@ const projects = [
     img: '/buscar.png',
     title: 'Proyecto en desarrollo',
     description: 'Próximamente se añadirá una descripción detallada de este proyecto.',
-    link: 'https://vitejs.dev',
+    link: 'https://i.pinimg.com/736x/20/0d/e9/200de9b7b704c4cd8b1a50b7ab64ab8e.jpg',
   },
 ];
 
