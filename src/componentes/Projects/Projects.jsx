@@ -14,7 +14,7 @@ const projects = [
     img: '/todolist.png',
     title: 'To-do List',
     description: 'Es una aplicación web de tareas en React con Tailwind CSS y Lucide.',
-    link: 'https://to-do-list-6cvuujznz-jeromill25-6313s-projects.vercel.app/',
+    link: 'https://to-do-list-rosy-sigma.vercel.app/',
   },
   {
     img: '/rick_morty.png',
